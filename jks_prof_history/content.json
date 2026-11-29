@@ -1161,44 +1161,7 @@
       ]
     }
   ],
-  "projects": [
-    {
-      "id": "liquid",
-      "title": "Visual Liquid Timer",
-      "category": {
-        "ko": "일상 속 도구",
-        "en": "Everyday tools"
-      },
-      "description": {
-        "ko": "구불구불한 액체 챔버와 Web Audio 알림을 갖춘 시각적 카운트다운 타이머.",
-        "en": "A visual countdown timer with a serpentine liquid chamber and Web Audio alerts."
-      },
-      "repo": "https://github.com/Orion8/orion8.github.io/tree/main/timer",
-      "demo": "https://orion8.github.io/cdx_timer/",
-      "thumbnail": null,
-      "video": null,
-      "source": "https://github.com/Orion8/orion8.github.io/blob/main/index.html",
-      "type": "application"
-    },
-    {
-      "id": "memory",
-      "title": "Memory",
-      "category": {
-        "ko": "인터랙티브 실험",
-        "en": "Interactive experiments"
-      },
-      "description": {
-        "ko": "인터랙티브 차트와 패턴을 통해 단기 시각 기억을 시험하고 훈련하는 실험.",
-        "en": "Test and train short-term visual memory through interactive charts and patterns."
-      },
-      "repo": "https://github.com/Orion8/orion8.github.io/blob/main/memory.html",
-      "demo": "https://orion8.github.io/memory.html",
-      "thumbnail": null,
-      "video": null,
-      "source": "https://github.com/Orion8/orion8.github.io/blob/main/index.html",
-      "type": "knowledge"
-    }
-  ],
+  "projects": [],
   "education": [
     {
       "degree": {
