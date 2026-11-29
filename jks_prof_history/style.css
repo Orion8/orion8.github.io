@@ -64,3 +64,7 @@ body{overflow-wrap:anywhere}
   .reference-links{align-items:stretch}
   .chapter-navigation small{font-size:13px}
 }
+
+/* The hobby page stays empty until its next update. */
+.coming-soon-page{min-height:100vh;min-height:100svh;display:grid;place-items:center;padding:24px;text-align:center}
+.coming-soon-page h1{font-size:clamp(32px,6vw,60px);letter-spacing:0;margin:0}
