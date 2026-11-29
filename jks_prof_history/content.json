@@ -146,7 +146,11 @@
               "kind": "video",
               "checkedAt": "2026-11-16"
             }
-          ]
+          ],
+          "summary": {
+            "ko": "PlayStation 낚시 게임의 물리와 환경, 플레이 시스템을 구현했습니다.",
+            "en": "Built physics, environments, and gameplay systems for a PlayStation fishing game."
+          }
         }
       ]
     },
@@ -239,7 +243,11 @@
               "checkedAt": "2026-11-16",
               "evidence": "https://gamefaqs.gamespot.com/ps/196735-battletanx-global-assault/videos/1343200"
             }
-          ]
+          ],
+          "summary": {
+            "ko": "PlayStation 전차 액션 게임의 렌더링·오디오·저장과 현지화 기능을 구현했습니다.",
+            "en": "Implemented rendering, audio, save handling, and localization features for the PlayStation tank action game."
+          }
         },
         {
           "id": "monsters",
@@ -250,7 +258,11 @@
               "en": "Monsters: improved collapsing buildings and damaged geometry, fire propagation and scorch effects, and PS2 assembly for building-floor bitmasks."
             }
           ],
-          "source": "Resume_2024_Keeseok_1.pdf, pp. 4, 6"
+          "source": "Resume_2024_Keeseok_1.pdf, pp. 4, 6",
+          "summary": {
+            "ko": "PS2에서 건물 붕괴와 화재 표현을 구현하고 최적화했습니다.",
+            "en": "Implemented and optimized building destruction and fire effects on PS2."
+          }
         },
         {
           "id": "army-men",
@@ -261,7 +273,11 @@
               "en": "Army Men: implemented vehicle integration with Havok, character/world collisions, driver and gunner cameras, NPC vehicle path following, and flamethrowers."
             }
           ],
-          "source": "Resume_2024_Keeseok_1.pdf, pp. 4, 6"
+          "source": "Resume_2024_Keeseok_1.pdf, pp. 4, 6",
+          "summary": {
+            "ko": "PS2 게임의 차량 물리와 카메라, NPC 차량 행동을 구현했습니다.",
+            "en": "Implemented vehicle physics, cameras, and NPC vehicle behavior for the PS2 game."
+          }
         },
         {
           "id": "wdl-thunder-tank",
@@ -299,7 +315,11 @@
               "kind": "video",
               "checkedAt": "2026-11-16"
             }
-          ]
+          ],
+          "summary": {
+            "ko": "3DO 재직 당시 참여한 콘솔 게임 프로젝트입니다.",
+            "en": "A console game project I worked on at 3DO."
+          }
         }
       ]
     },
@@ -384,7 +404,11 @@
               "kind": "page",
               "checkedAt": "2026-11-16"
             }
-          ]
+          ],
+          "summary": {
+            "ko": "서버·기획 이슈의 해결 과정을 지원하고 팀 간 일정과 작업을 조율해 Tantra V2 출시를 진행했습니다.",
+            "en": "Supported server and design issue resolution and coordinated schedules and work across teams through the Tantra V2 release."
+          }
         }
       ]
     },
@@ -453,7 +477,11 @@
               "kind": "page",
               "checkedAt": "2026-11-16"
             }
-          ]
+          ],
+          "summary": {
+            "ko": "온라인 격투 게임의 캐릭터 액션과 물리·파편화 시스템을 개발했습니다.",
+            "en": "Developed character action, physics, and fragmentation systems for an online fighting game."
+          }
         }
       ]
     },
@@ -560,7 +588,11 @@
               "kind": "page",
               "checkedAt": "2026-11-16"
             }
-          ]
+          ],
+          "summary": {
+            "ko": "Unreal Engine 3 리듬 게임에서 클라이언트 팀을 이끌고 캐릭터 물리와 네트워크 시스템을 개발했습니다.",
+            "en": "Led client teams and developed character physics and network systems for an Unreal Engine 3 rhythm game."
+          }
         }
       ]
     },
@@ -614,7 +646,11 @@
               "en": "InvaderZ: developed weapons including missiles, lasers, and mines, plus UI and touch controls."
             }
           ],
-          "source": "Resume_2024_Keeseok_1.pdf, pp. 3–4"
+          "source": "Resume_2024_Keeseok_1.pdf, pp. 3–4",
+          "summary": {
+            "ko": "iOS 게임의 무기 시스템과 UI, 터치 조작을 구현했습니다.",
+            "en": "Implemented weapon systems, UI, and touch controls for the iOS game."
+          }
         },
         {
           "id": "bomb",
@@ -637,7 +673,11 @@
               "kind": "video",
               "checkedAt": "2026-11-20"
             }
-          ]
+          ],
+          "summary": {
+            "ko": "iOS 게임의 게임플레이를 설계하고 전체 게임플레이 기능을 구현했습니다.",
+            "en": "Designed gameplay and implemented all gameplay functionality for the iOS game."
+          }
         },
         {
           "id": "mobile-research",
@@ -648,7 +688,11 @@
               "en": "Explored iPhone 4 gyroscope camera controls, fish schooling, and underwater caustic lighting."
             }
           ],
-          "source": "Resume_2024_Keeseok_1.pdf, pp. 3–4"
+          "source": "Resume_2024_Keeseok_1.pdf, pp. 3–4",
+          "summary": {
+            "ko": "모바일 입력과 수중 장면 표현을 Unity로 실험했습니다.",
+            "en": "Explored mobile input and underwater scene techniques in Unity."
+          }
         }
       ]
     },
@@ -746,7 +790,11 @@
               "kind": "video",
               "checkedAt": "2026-11-20"
             }
-          ]
+          ],
+          "summary": {
+            "ko": "농장 경영과 전투가 결합된 게임의 캐릭터·전투 시스템을 설계하고 구현했습니다.",
+            "en": "Designed and implemented character and combat systems for a game combining farm management and action RPG gameplay."
+          }
         }
       ]
     },
@@ -834,7 +882,11 @@
               "kind": "page",
               "checkedAt": "2026-11-16"
             }
-          ]
+          ],
+          "summary": {
+            "ko": "실시간 전투 시스템의 소프트웨어 구조를 설계하고, 행동 트리 AI와 데이터 중심 전투 시스템을 구현했습니다.",
+            "en": "Designed the software architecture for real-time combat and implemented behavior-tree AI and data-driven combat systems."
+          }
         }
       ]
     },
@@ -888,7 +940,11 @@
               "en": "Implemented camera previews in 3D space, screen fitting, selected-background-color removal, and prop creation, selection, and deletion."
             }
           ],
-          "source": "Resume_2024_Keeseok_1.pdf, p. 3"
+          "source": "Resume_2024_Keeseok_1.pdf, p. 3",
+          "summary": {
+            "ko": "카메라 영상과 편집 가능한 3D 소품을 결합하는 Android 프로토타입을 개발했습니다.",
+            "en": "Developed an Android prototype combining camera previews with editable 3D props."
+          }
         },
         {
           "id": "daydream-vr",
@@ -899,7 +955,11 @@
               "en": "For Google Daydream, built a runtime-editable concert stage and background-screen shader, with objects that move or scale with audio signal strength."
             }
           ],
-          "source": "Resume_2024_Keeseok_1.pdf, p. 3"
+          "source": "Resume_2024_Keeseok_1.pdf, p. 3",
+          "summary": {
+            "ko": "Google Daydream에서 편집 가능한 콘서트 무대와 음악에 반응하는 오브젝트를 구현했습니다.",
+            "en": "Built an editable concert stage and audio-reactive objects for Google Daydream."
+          }
         },
         {
           "id": "oculus-vr",
@@ -910,7 +970,11 @@
               "en": "For Oculus, implemented an audio action system with audio-reactive lighting, particles, spotlights, and object scaling."
             }
           ],
-          "source": "Resume_2024_Keeseok_1.pdf, p. 3"
+          "source": "Resume_2024_Keeseok_1.pdf, p. 3",
+          "summary": {
+            "ko": "Oculus에서 음악에 반응하는 조명과 시각 효과를 구현했습니다.",
+            "en": "Implemented audio-reactive lighting and visual effects for Oculus."
+          }
         }
       ]
     },
@@ -978,7 +1042,11 @@
               "checkedAt": "2026-11-16",
               "evidence": "https://welcon.kocca.kr/en/directory/content/poing-poing-jump-to-freedom--4360"
             }
-          ]
+          ],
+          "summary": {
+            "ko": "캐주얼 점프 게임의 캐릭터 액션과 런타임 레벨 생성 시스템을 개발했습니다.",
+            "en": "Developed character action and runtime level generation for a casual jumping game."
+          }
         }
       ]
     },
@@ -1072,7 +1140,11 @@
               "checkedAt": "2026-11-16",
               "evidence": "https://www.archipin.com/promotion/?uid=70&mod=document"
             }
-          ]
+          ],
+          "summary": {
+            "ko": "RPG형 언어 학습 앱의 NPC 대화와 지식 그래프, 멀티플레이 클라이언트를 개발했습니다.",
+            "en": "Developed NPC dialogue, knowledge-graph features, and multiplayer client systems for an RPG-based language-learning app."
+          }
         },
         {
           "id": "language-learning-prototype",
@@ -1083,7 +1155,11 @@
               "en": "Built prototype dialogue actions with Timeline and Cinemachine, Blendshape expression tracks, runtime bindings, and state-driven cameras."
             }
           ],
-          "source": "Resume_2024_Keeseok_1.pdf, pp. 2, 5"
+          "source": "Resume_2024_Keeseok_1.pdf, pp. 2, 5",
+          "summary": {
+            "ko": "3D RPG 언어 학습 프로토타입의 대화 연출과 표정·카메라 시스템을 구현했습니다.",
+            "en": "Implemented dialogue sequences, facial expression tracks, and camera systems for a 3D RPG language-learning prototype."
+          }
         }
       ]
     },
@@ -1145,7 +1221,11 @@
               "en": "Implemented zBufferOnly, VisualModel, Wireframe, and Frontframe rendering modes and a store-alignment wizard."
             }
           ],
-          "source": "Resume_2024_Keeseok_1.pdf, pp. 1–2, 5"
+          "source": "Resume_2024_Keeseok_1.pdf, pp. 1–2, 5",
+          "summary": {
+            "ko": "Magic Leap 2와 Unity로 매장 데이터를 3D 공간으로 구성하는 디지털 트윈 클라이언트를 개발했습니다.",
+            "en": "Developed a digital-twin client that builds 3D store spaces from store data using Magic Leap 2 and Unity."
+          }
         },
         {
           "id": "backroom-interaction",
@@ -1156,7 +1236,11 @@
               "en": "Built gaze/head-tracked UI, fixation stabilization, multi-line raycast button selection, and gesture recognition using finger-bone positions."
             }
           ],
-          "source": "Resume_2024_Keeseok_1.pdf, pp. 1–2, 5"
+          "source": "Resume_2024_Keeseok_1.pdf, pp. 1–2, 5",
+          "summary": {
+            "ko": "시선과 손동작으로 조작하는 MR 인터랙션 프로토타입을 개발했습니다.",
+            "en": "Developed an MR interaction prototype controlled through gaze and hand gestures."
+          }
         }
       ]
     }
