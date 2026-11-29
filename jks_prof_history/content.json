@@ -23,7 +23,6 @@
       "Android / iOS",
       "PC / Console"
     ],
-    "source": "User-provided creator direction, 2026-10-30; Resume_2024_Keeseok_1.pdf, p. 1 for name, contact, and career skills",
     "focus": [
       {
         "title": {
@@ -114,7 +113,6 @@
           "en": "Developed an in-game character animation tool, collision detection, FMV playback, and HUD systems."
         }
       ],
-      "source": "Resume_2024_Keeseok_1.pdf, p. 4; start month supplied by user",
       "id": "soar",
       "work": [
         {
@@ -134,7 +132,6 @@
               "en": "Developed an in-game character animation tool, collision detection, FMV playback, and HUD systems."
             }
           ],
-          "source": "Resume_2024_Keeseok_1.pdf, p. 4; start month supplied by user",
           "references": [
             {
               "url": "https://www.youtube.com/watch?v=wuzTWGVbNzY",
@@ -193,7 +190,6 @@
           "en": "Army Men: implemented vehicle integration with Havok, character/world collisions, driver and gunner cameras, NPC vehicle path following, and flamethrowers."
         }
       ],
-      "source": "Resume_2024_Keeseok_1.pdf, pp. 4, 6",
       "logo": {
         "path": "./assets/companies/3do-1997.png",
         "source": "https://en.wikipedia.org/wiki/The_3DO_Company",
@@ -210,7 +206,6 @@
               "en": "BattleTanx: implemented culling, sound priorities, radar HUD, memory-card file handling, five-language localization, FMV, and a VRAM usage viewer."
             }
           ],
-          "source": "Resume_2024_Keeseok_1.pdf, pp. 4, 6",
           "references": [
             {
               "url": "https://www.mobygames.com/game/3669/battletanx-global-assault/credits/playstation/",
@@ -258,7 +253,6 @@
               "en": "Monsters: improved collapsing buildings and damaged geometry, fire propagation and scorch effects, and PS2 assembly for building-floor bitmasks."
             }
           ],
-          "source": "Resume_2024_Keeseok_1.pdf, pp. 4, 6",
           "summary": {
             "ko": "PS2에서 건물 붕괴와 화재 표현을 구현하고 최적화했습니다.",
             "en": "Implemented and optimized building destruction and fire effects on PS2."
@@ -273,7 +267,6 @@
               "en": "Army Men: implemented vehicle integration with Havok, character/world collisions, driver and gunner cameras, NPC vehicle path following, and flamethrowers."
             }
           ],
-          "source": "Resume_2024_Keeseok_1.pdf, pp. 4, 6",
           "summary": {
             "ko": "PS2 게임의 차량 물리와 카메라, NPC 차량 행동을 구현했습니다.",
             "en": "Implemented vehicle physics, cameras, and NPC vehicle behavior for the PS2 game."
@@ -283,7 +276,6 @@
           "id": "wdl-thunder-tank",
           "title": "WDL: Thunder Tank",
           "details": [],
-          "source": "Resume_2024_Keeseok_1.pdf, pp. 4, 6",
           "references": [
             {
               "url": "https://www.mobygames.com/game/233465/world-destruction-league-thunder-tanks/credits/playstation/",
@@ -363,7 +355,6 @@
           "en": "Managed project priorities and hired staff for the team."
         }
       ],
-      "source": "Resume_2024_Keeseok_1.pdf, p. 4; user-provided role clarification, 2026-11-19",
       "logo": {
         "path": "./assets/companies/hanbitsoft-official.png",
         "source": "https://www.hanbitsoft.co.kr/company/ci",
@@ -392,7 +383,6 @@
               "en": "Managed project priorities and hired staff for the team."
             }
           ],
-          "source": "Resume_2024_Keeseok_1.pdf, p. 4; user-provided role clarification, 2026-11-19",
           "references": [
             {
               "url": "https://www.gamechosun.co.kr/webzine/article/view.php?no=22587",
@@ -444,7 +434,6 @@
           "en": "Built automatic object fragmentation with triangle subdivision and per-fragment physics; managed schedules and task priorities."
         }
       ],
-      "source": "Resume_2024_Keeseok_1.pdf, p. 4",
       "logo": {
         "path": "./assets/companies/windysoft-2006.png",
         "source": "https://pdf.irpocket.com/C3810/RIfF/rJ4w.pdf#page=15",
@@ -465,7 +454,6 @@
               "en": "Built automatic object fragmentation with triangle subdivision and per-fragment physics; managed schedules and task priorities."
             }
           ],
-          "source": "Resume_2024_Keeseok_1.pdf, p. 4",
           "references": [
             {
               "url": "https://www.newswire.co.kr/newsRead.php?no=93593",
@@ -521,7 +509,6 @@
           "en": "Managed runtime network synchronization of player inputs and profiled performance to identify optimization bottlenecks."
         }
       ],
-      "source": "Resume_2024_Keeseok_1.pdf, pp. 4, 6",
       "logo": {
         "path": "./assets/companies/nurien-2009.png",
         "source": "https://www.nvidia.cn/docs/io/65527/ecs_show_guide_final.pdf#page=73",
@@ -546,7 +533,6 @@
               "en": "Managed runtime network synchronization of player inputs and profiled performance to identify optimization bottlenecks."
             }
           ],
-          "source": "Resume_2024_Keeseok_1.pdf, pp. 4, 6",
           "references": [
             {
               "url": "https://www.youtube.com/watch?v=DxyJ0CDEpOk",
@@ -634,7 +620,6 @@
           "en": "Explored iPhone 4 gyroscope camera controls, fish schooling, and underwater caustic lighting."
         }
       ],
-      "source": "Resume_2024_Keeseok_1.pdf, pp. 3–4",
       "id": "catonloft",
       "work": [
         {
@@ -646,7 +631,6 @@
               "en": "InvaderZ: developed weapons including missiles, lasers, and mines, plus UI and touch controls."
             }
           ],
-          "source": "Resume_2024_Keeseok_1.pdf, pp. 3–4",
           "summary": {
             "ko": "iOS 게임의 무기 시스템과 UI, 터치 조작을 구현했습니다.",
             "en": "Implemented weapon systems, UI, and touch controls for the iOS game."
@@ -661,7 +645,6 @@
               "en": "Bomb: designed gameplay and implemented all gameplay functionality."
             }
           ],
-          "source": "Resume_2024_Keeseok_1.pdf, pp. 3–4",
           "references": [
             {
               "url": "https://www.youtube.com/watch?v=V7qG91Yo-L8",
@@ -688,7 +671,6 @@
               "en": "Explored iPhone 4 gyroscope camera controls, fish schooling, and underwater caustic lighting."
             }
           ],
-          "source": "Resume_2024_Keeseok_1.pdf, pp. 3–4",
           "summary": {
             "ko": "모바일 입력과 수중 장면 표현을 Unity로 실험했습니다.",
             "en": "Explored mobile input and underwater scene techniques in Unity."
@@ -732,7 +714,6 @@
           "en": "Managed a single version-controlled project for multiple platforms and integrated advertising and analytics plugins."
         }
       ],
-      "source": "Resume_2024_Keeseok_1.pdf, pp. 3, 5",
       "logo": {
         "path": "./assets/companies/pangalore-2011-reference.jpg",
         "source": "https://gamesbeat.com/korean-game-startup-pangalore-targets-html5-games/",
@@ -758,7 +739,6 @@
               "en": "Managed a single version-controlled project for multiple platforms and integrated advertising and analytics plugins."
             }
           ],
-          "source": "Resume_2024_Keeseok_1.pdf, pp. 3, 5",
           "references": [
             {
               "url": "https://www.pocketgamer.com/knightly-adventure/cross-platform-harvesting-building-and-questing-comes-to-ios-and-facebook-with-k/",
@@ -842,7 +822,6 @@
           "en": "Implemented animation retargeting across characters with Unity Mecanim."
         }
       ],
-      "source": "Resume_2024_Keeseok_1.pdf, pp. 3, 5",
       "id": "raiz",
       "work": [
         {
@@ -870,7 +849,6 @@
               "en": "Implemented animation retargeting across characters with Unity Mecanim."
             }
           ],
-          "source": "Resume_2024_Keeseok_1.pdf, pp. 3, 5",
           "references": [
             {
               "url": "https://navercorp.com/media/pressReleasesDetail?seq=29265",
@@ -928,7 +906,6 @@
           "en": "Implemented audio-reactive lighting, particles, spotlights, object movement, and scaling."
         }
       ],
-      "source": "Resume_2024_Keeseok_1.pdf, p. 3",
       "id": "huid",
       "work": [
         {
@@ -940,7 +917,6 @@
               "en": "Implemented camera previews in 3D space, screen fitting, selected-background-color removal, and prop creation, selection, and deletion."
             }
           ],
-          "source": "Resume_2024_Keeseok_1.pdf, p. 3",
           "summary": {
             "ko": "카메라 영상과 편집 가능한 3D 소품을 결합하는 Android 프로토타입을 개발했습니다.",
             "en": "Developed an Android prototype combining camera previews with editable 3D props."
@@ -955,7 +931,6 @@
               "en": "For Google Daydream, built a runtime-editable concert stage and background-screen shader, with objects that move or scale with audio signal strength."
             }
           ],
-          "source": "Resume_2024_Keeseok_1.pdf, p. 3",
           "summary": {
             "ko": "Google Daydream에서 편집 가능한 콘서트 무대와 음악에 반응하는 오브젝트를 구현했습니다.",
             "en": "Built an editable concert stage and audio-reactive objects for Google Daydream."
@@ -970,7 +945,6 @@
               "en": "For Oculus, implemented an audio action system with audio-reactive lighting, particles, spotlights, and object scaling."
             }
           ],
-          "source": "Resume_2024_Keeseok_1.pdf, p. 3",
           "summary": {
             "ko": "Oculus에서 음악에 반응하는 조명과 시각 효과를 구현했습니다.",
             "en": "Implemented audio-reactive lighting and visual effects for Oculus."
@@ -1006,7 +980,6 @@
           "en": "Developed character action mechanics, level and stepping-stone generation, and item spawners."
         }
       ],
-      "source": "Resume_2024_Keeseok_1.pdf, pp. 2–3",
       "id": "rhplus",
       "work": [
         {
@@ -1018,7 +991,6 @@
               "en": "Developed character action mechanics, level and stepping-stone generation, and item spawners."
             }
           ],
-          "source": "Resume_2024_Keeseok_1.pdf, pp. 2–3",
           "references": [
             {
               "url": "https://play.google.com/store/apps/details?id=com.rhplus.poing_poing",
@@ -1091,7 +1063,6 @@
           "en": "Built prototype dialogue actions with Timeline and Cinemachine, Blendshape expression tracks, runtime bindings, and state-driven cameras."
         }
       ],
-      "source": "Resume_2024_Keeseok_1.pdf, pp. 2, 5",
       "logo": {
         "path": "./assets/companies/archipin-2021.png",
         "source": "https://www.edaily.co.kr/News/Read?mediaCodeNo=257&newsId=01758086629281800",
@@ -1116,7 +1087,6 @@
               "en": "Designed protocols with server engineers and implemented WebSocket handling, packets, scene loading, and invited-player position synchronization."
             }
           ],
-          "source": "Resume_2024_Keeseok_1.pdf, pp. 2, 5",
           "references": [
             {
               "url": "https://www.helloludi.com/",
@@ -1155,7 +1125,6 @@
               "en": "Built prototype dialogue actions with Timeline and Cinemachine, Blendshape expression tracks, runtime bindings, and state-driven cameras."
             }
           ],
-          "source": "Resume_2024_Keeseok_1.pdf, pp. 2, 5",
           "summary": {
             "ko": "3D RPG 언어 학습 프로토타입의 대화 연출과 표정·카메라 시스템을 구현했습니다.",
             "en": "Implemented dialogue sequences, facial expression tracks, and camera systems for a 3D RPG language-learning prototype."
@@ -1200,7 +1169,6 @@
           "en": "Built gaze/head-tracked UI, fixation stabilization, multi-line raycast button selection, and gesture recognition using finger-bone positions."
         }
       ],
-      "source": "Resume_2024_Keeseok_1.pdf, pp. 1–2, 5",
       "logo": {
         "path": "./assets/companies/project-archer-2021.png",
         "source": "https://www.builtinseattle.com/articles/seattle-featured-companies-january-2022",
@@ -1221,7 +1189,6 @@
               "en": "Implemented zBufferOnly, VisualModel, Wireframe, and Frontframe rendering modes and a store-alignment wizard."
             }
           ],
-          "source": "Resume_2024_Keeseok_1.pdf, pp. 1–2, 5",
           "summary": {
             "ko": "Magic Leap 2와 Unity로 매장 데이터를 3D 공간으로 구성하는 디지털 트윈 클라이언트를 개발했습니다.",
             "en": "Developed a digital-twin client that builds 3D store spaces from store data using Magic Leap 2 and Unity."
@@ -1236,7 +1203,6 @@
               "en": "Built gaze/head-tracked UI, fixation stabilization, multi-line raycast button selection, and gesture recognition using finger-bone positions."
             }
           ],
-          "source": "Resume_2024_Keeseok_1.pdf, pp. 1–2, 5",
           "summary": {
             "ko": "시선과 손동작으로 조작하는 MR 인터랙션 프로토타입을 개발했습니다.",
             "en": "Developed an MR interaction prototype controlled through gaze and hand gestures."
@@ -1253,7 +1219,6 @@
         "en": "M.S., Computer Science"
       },
       "school": "The George Washington University",
-      "source": "Resume_2024_Keeseok_1.pdf, p. 4; graduation month supplied by user, 2026-11-24",
       "graduated": "1996-05"
     },
     {
@@ -1262,7 +1227,6 @@
         "en": "B.S., Computer Science"
       },
       "school": "Iowa State University",
-      "source": "Resume_2024_Keeseok_1.pdf, p. 5; graduation month supplied by user, 2026-11-24",
       "graduated": "1994-05"
     }
   ],
@@ -1275,8 +1239,6 @@
       "ko": "2007년 8월 15일 수상. Ageia/Nvidia 주최. PhysX 강체로 의상·머리카락·귀걸이·목걸이·치마의 움직임을 구현한 작업으로 수상.",
       "en": "Awarded August 15, 2007. Sponsored by Ageia/Nvidia. Awarded for simulating costume, hair, earring, necklace, and skirt movement with PhysX rigid bodies."
     },
-    "source": "Resume_2024_Keeseok_1.pdf, p. 5; award date supplied by user, 2026-11-24",
     "date": "2007-08-15"
-  },
-  "resumeAsOf": "2024-04"
+  }
 }
