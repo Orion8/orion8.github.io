@@ -1043,8 +1043,8 @@
         "en": "Seoul, Korea"
       },
       "description": {
-        "ko": "캐주얼 점프 게임 PoingPoing에서 캐릭터 액션과 런타임 레벨 생성 시스템을 구현했습니다.",
-        "en": "Implemented character actions and runtime level generation for the casual jumping game PoingPoing."
+        "ko": "Crear를 통해 출시된 캐주얼 점프 게임 PoingPoing에서 캐릭터 액션과 런타임 레벨 생성 시스템을 구현했습니다.",
+        "en": "Implemented character actions and runtime level generation for PoingPoing, a casual jumping game released through Crear."
       },
       "projects": [
         "PoingPoing · Android / iOS / Unity"
@@ -1101,8 +1101,8 @@
             }
           ],
           "summary": {
-            "ko": "캐주얼 점프 게임의 캐릭터 액션과 런타임 레벨 생성 시스템을 개발했습니다.",
-            "en": "Developed character action and runtime level generation for a casual jumping game."
+            "ko": "Crear를 통해 출시된 캐주얼 점프 게임의 캐릭터 액션과 런타임 레벨 생성 시스템을 개발했습니다.",
+            "en": "Developed character action and runtime level generation for a casual jumping game released through Crear."
           }
         }
       ]
