@@ -47,6 +47,17 @@ if(hobby){target.append(visual(hobby),projectLinks(hobby));return;}
 if(project){
  const primary=project.details.slice(0,3),additional=project.details.slice(3);
  if(primary.length){const section=contributions(primary,t.keyContributions);section.classList.add('key-contributions');target.append(section);}
+ for (const screenshot of project.screenshots || []) {
+   const figure = el('figure', null, 'project-screenshot');
+   const image = el('img');
+   image.src = screenshot.path;
+   image.width = screenshot.width;
+   image.height = screenshot.height;
+   image.alt = screenshot.alt[language];
+   image.loading = 'lazy';
+   figure.append(image, el('figcaption', screenshot.caption[language]));
+   target.append(figure);
+ }
  const refs=referenceLinks(project);if(refs)target.append(refs);
  if(additional.length){const section=contributions(additional,t.additionalContributions);section.classList.add('additional-contributions');target.append(section);}
  const context=el('p',null,'detail-context');context.append(el('span',t.projectContext+' · '),internal(detailURL(company),company.title[language]+' ↗'));target.append(context);
