@@ -1228,7 +1228,19 @@
           "summary": {
             "ko": "시선과 손동작으로 조작하는 MR 인터랙션 프로토타입을 개발했습니다.",
             "en": "Developed an MR interaction prototype controlled through gaze and hand gestures."
-          }
+          },
+          "references": [
+            {
+              "url": "https://www.youtube.com/watch?v=AKC8YFfoUAw",
+              "publisher": "YouTube",
+              "label": {
+                "ko": "Magic Leap 2에서 서로 가깝게 배치된 버튼 중 하나를 선택하기 위한 시선 추적 및 손동작 테스트.",
+                "en": "Performed eye tracking and hand gesture tests to select one of the closely positioned buttons on the MagicLeap 2 device."
+              },
+              "kind": "video",
+              "checkedAt": "2026-11-29"
+            }
+          ]
         }
       ]
     }
