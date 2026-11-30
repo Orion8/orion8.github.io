@@ -1203,6 +1203,16 @@
               },
               "kind": "video",
               "checkedAt": "2026-11-29"
+            },
+            {
+              "url": "https://www.youtube.com/watch?v=S0xlhkvIwbY",
+              "publisher": "YouTube",
+              "label": {
+                "ko": "회사 시설에서 Magic Leap 2 기기로 진행한 CDT 클라이언트 앱 테스트.",
+                "en": "CDT client app test on the MagicLeap 2 device at the company facility."
+              },
+              "kind": "video",
+              "checkedAt": "2026-11-29"
             }
           ]
         },
