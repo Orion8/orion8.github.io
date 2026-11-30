@@ -1192,7 +1192,19 @@
           "summary": {
             "ko": "Magic Leap 2와 Unity로 매장 데이터를 3D 공간으로 구성하는 디지털 트윈 클라이언트를 개발했습니다.",
             "en": "Developed a digital-twin client that builds 3D store spaces from store data using Magic Leap 2 and Unity."
-          }
+          },
+          "references": [
+            {
+              "url": "https://www.youtube.com/watch?v=oIEERPX92yw",
+              "publisher": "YouTube",
+              "label": {
+                "ko": "회사 시설에서 Magic Leap 2 기기로 진행한 CDT 테스트.",
+                "en": "CDT test on the MagicLeap 2 device at the company facility."
+              },
+              "kind": "video",
+              "checkedAt": "2026-11-29"
+            }
+          ]
         },
         {
           "id": "backroom-interaction",
