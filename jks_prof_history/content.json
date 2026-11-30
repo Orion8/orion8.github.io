@@ -1109,6 +1109,16 @@
               "kind": "video",
               "checkedAt": "2026-11-16",
               "evidence": "https://www.archipin.com/promotion/?uid=70&mod=document"
+            },
+            {
+              "url": "https://www.youtube.com/watch?v=HvKGi96EC0I",
+              "publisher": "YouTube",
+              "label": {
+                "ko": "플레이 소개 영상",
+                "en": "Gameplay overview video"
+              },
+              "kind": "video",
+              "checkedAt": "2026-11-29"
             }
           ],
           "summary": {
