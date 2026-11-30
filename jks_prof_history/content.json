@@ -1182,7 +1182,8 @@
               },
               "kind": "page",
               "checkedAt": "2026-11-16",
-              "evidence": "https://www.archipin.com/helloludi/"
+              "evidence": "https://www.archipin.com/helloludi/",
+              "thumbnail": "./assets/projects/hello-ludi-official-website.jpg"
             },
             {
               "url": "https://www.youtube.com/watch?v=zE4gc01tmQQ",

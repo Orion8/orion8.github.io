@@ -44,6 +44,16 @@ function referenceLinks(work,compact=false){
     }
     a.prepend(preview);
   }
+  if (ref.thumbnail) {
+    a.classList.add('website-reference');
+    const thumbnail = el('img', null, 'website-preview');
+    thumbnail.alt = '';
+    thumbnail.loading = 'lazy';
+    thumbnail.decoding = 'async';
+    thumbnail.addEventListener('error', () => thumbnail.remove(), { once: true });
+    thumbnail.src = ref.thumbnail;
+    a.prepend(thumbnail);
+  }
   links.append(a);
  }
  box.append(links);return box;
