@@ -595,8 +595,8 @@
               "width": 1024,
               "height": 768,
               "caption": {
-                "ko": "Unreal 에디터를 사용한 초기 성능 평가",
-                "en": "Preliminary performance evaluation using Unreal Editor."
+                "ko": "Mstar 프로젝트 초기에 Unreal 에디터로 진행한 성능 테스트",
+                "en": "Performance test run in Unreal Editor at the start of the Mstar project."
               },
               "alt": {
                 "ko": "Mstar 춤 장면 위에 표시된 물리 및 게임 성능 통계",
