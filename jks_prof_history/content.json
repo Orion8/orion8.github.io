@@ -1004,6 +1004,16 @@
               "evidence": "https://www.taptap.io/app/87415"
             },
             {
+              "url": "https://apps.apple.com/us/app/poing-poing-jump-to-freedom/id1354891644",
+              "publisher": "App Store",
+              "label": {
+                "ko": "iOS 스토어 페이지",
+                "en": "iOS store page"
+              },
+              "kind": "page",
+              "checkedAt": "2026-11-29"
+            },
+            {
               "url": "https://www.youtube.com/watch?v=vm-5yOiVC0c",
               "publisher": "KOCCA WELCON · YouTube",
               "label": {
