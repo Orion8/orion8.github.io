@@ -859,6 +859,36 @@
               },
               "kind": "page",
               "checkedAt": "2026-11-16"
+            },
+            {
+              "url": "https://www.youtube.com/watch?v=I8TjOyoeDa4",
+              "publisher": "YouTube",
+              "label": {
+                "ko": "신의 탑 전투 시스템 개발 중 Unity 에디터의 테스트 장면을 모니터로 촬영한 영상",
+                "en": "Recording a test scene in the Unity editor during the development of the Tower of God combat system."
+              },
+              "kind": "video",
+              "checkedAt": "2026-11-29"
+            },
+            {
+              "url": "https://www.youtube.com/watch?v=wwy52WdnGcg",
+              "publisher": "YouTube",
+              "label": {
+                "ko": "Android 기기 플레이 테스트 1",
+                "en": "Android device playtest 1"
+              },
+              "kind": "video",
+              "checkedAt": "2026-11-29"
+            },
+            {
+              "url": "https://www.youtube.com/watch?v=MY1QMG9RM8M",
+              "publisher": "YouTube",
+              "label": {
+                "ko": "Android 기기 플레이 테스트 2",
+                "en": "Android device playtest 2"
+              },
+              "kind": "video",
+              "checkedAt": "2026-11-29"
             }
           ],
           "summary": {
