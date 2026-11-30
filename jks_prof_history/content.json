@@ -603,7 +603,7 @@
       },
       "projects": [
         "InvaderZ · iOS",
-        "Bomb · iOS",
+        "BBBomb · iOS",
         "Mobile device research · Unity"
       ],
       "details": [
@@ -612,8 +612,8 @@
           "en": "InvaderZ: developed weapons including missiles, lasers, and mines, plus UI and touch controls."
         },
         {
-          "ko": "Bomb: 게임플레이 설계와 전체 게임플레이 기능 구현.",
-          "en": "Bomb: designed gameplay and implemented all gameplay functionality."
+          "ko": "BBBomb: 게임플레이 설계와 전체 게임플레이 기능 구현.",
+          "en": "BBBomb: designed gameplay and implemented all gameplay functionality."
         },
         {
           "ko": "iPhone 4 자이로 입력 기반 카메라 제어, 물고기 군집 행동과 수중 코스틱 조명 연구.",
@@ -638,11 +638,11 @@
         },
         {
           "id": "bomb",
-          "title": "Bomb · iOS",
+          "title": "BBBomb · iOS",
           "details": [
             {
-              "ko": "Bomb: 게임플레이 설계와 전체 게임플레이 기능 구현.",
-              "en": "Bomb: designed gameplay and implemented all gameplay functionality."
+              "ko": "BBBomb: 게임플레이 설계와 전체 게임플레이 기능 구현.",
+              "en": "BBBomb: designed gameplay and implemented all gameplay functionality."
             }
           ],
           "references": [
@@ -650,8 +650,8 @@
               "url": "https://www.youtube.com/watch?v=V7qG91Yo-L8",
               "publisher": "YouTube",
               "label": {
-                "ko": "플레이 영상",
-                "en": "Gameplay video"
+                "ko": "iPhone 4에서 진행한 BBBomb 플레이 테스트",
+                "en": "BBBomb gameplay test on an iPhone 4"
               },
               "kind": "video",
               "checkedAt": "2026-11-20"
