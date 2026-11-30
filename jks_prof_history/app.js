@@ -26,6 +26,24 @@ function referenceLinks(work,compact=false){
   const a=link(ref.url,ref.label[language]+' · '+ref.publisher+' ↗');
   a.className='product-reference';a.dataset.referenceKind=ref.kind;
   a.setAttribute('aria-label',work.title+' · '+ref.label[language]+' · '+ref.publisher);
+  if (ref.kind === 'video') {
+    a.classList.add('video-reference');
+    const preview = el('span', null, 'video-preview');
+    preview.setAttribute('aria-hidden', 'true');
+    const url = new URL(ref.url);
+    const videoId = url.searchParams.get('v') || '';
+    if (url.hostname === 'www.youtube.com' && /^[a-zA-Z0-9_-]{11}$/.test(videoId)) {
+      const thumbnail = el('img');
+      thumbnail.alt = '';
+      thumbnail.loading = 'lazy';
+      thumbnail.decoding = 'async';
+      thumbnail.referrerPolicy = 'no-referrer';
+      thumbnail.addEventListener('error', () => thumbnail.remove(), { once: true });
+      thumbnail.src = 'https://i.ytimg.com/vi/' + videoId + '/mqdefault.jpg';
+      preview.append(thumbnail);
+    }
+    a.prepend(preview);
+  }
   links.append(a);
  }
  box.append(links);return box;
@@ -55,7 +73,9 @@ if(project){
    image.height = screenshot.height;
    image.alt = screenshot.alt[language];
    image.loading = 'lazy';
-   figure.append(image, el('figcaption', screenshot.caption[language]));
+   const original = link(screenshot.path);
+   original.append(image);
+   figure.append(original, el('figcaption', screenshot.caption[language]));
    target.append(figure);
  }
  const refs=referenceLinks(project);if(refs)target.append(refs);

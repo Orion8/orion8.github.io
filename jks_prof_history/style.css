@@ -107,3 +107,43 @@ body{overflow-wrap:anywhere}
   font-size: 0.875rem;
   color: var(--muted);
 }
+
+.video-reference {
+  gap: 0.75rem;
+  padding: 0.4rem 0.75rem 0.4rem 0.4rem;
+}
+.video-preview {
+  position: relative;
+  display: grid;
+  place-items: center;
+  flex: 0 0 auto;
+  width: clamp(5.5rem, 22vw, 8rem);
+  aspect-ratio: 16 / 9;
+  overflow: hidden;
+  border-radius: 3px;
+  background: var(--ink);
+}
+.video-preview img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+.video-preview::after {
+  content: "▶";
+  position: absolute;
+  display: grid;
+  place-items: center;
+  width: 1.9rem;
+  height: 1.9rem;
+  border-radius: 50%;
+  background: #152019e8;
+  color: white;
+  font-size: 0.75rem;
+}
+.project-screenshot {
+  width: min(100%, 22rem);
+}
+.project-screenshot a {
+  display: block;
+}
