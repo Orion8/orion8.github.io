@@ -565,6 +565,16 @@
               "checkedAt": "2026-11-20"
             },
             {
+              "url": "https://www.youtube.com/watch?v=3K9-8G5PSOs",
+              "publisher": "YouTube",
+              "label": {
+                "ko": "두 플레이어가 나란히 대결하는 영상",
+                "en": "Video of two players competing side by side."
+              },
+              "kind": "video",
+              "checkedAt": "2026-11-29"
+            },
+            {
               "url": "https://ch.netmarble.com/Newsroom/PressRelease/Detail?bbs_code=1014&post_seq=2505",
               "publisher": "Netmarble",
               "label": {
