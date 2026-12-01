@@ -403,7 +403,35 @@
           "summary": {
             "ko": "서버·기획 이슈의 해결 과정을 지원하고 팀 간 일정과 작업을 조율해 Tantra V2 출시를 진행했습니다.",
             "en": "Supported server and design issue resolution and coordinated schedules and work across teams through the Tantra V2 release."
-          }
+          },
+          "screenshots": [
+            {
+              "path": "./assets/projects/tantra-japan-login.jpg",
+              "width": 800,
+              "height": 600,
+              "caption": {
+                "ko": "탄트라 일본 서비스 로그인 화면",
+                "en": "Login screen from the Japanese release of Tantra"
+              },
+              "alt": {
+                "ko": "캐릭터 일러스트 앞에 일본어 로그인 입력란이 있는 탄트라 화면",
+                "en": "Tantra characters behind a Japanese-language login form"
+              }
+            },
+            {
+              "path": "./assets/projects/tantra-asura-concept.jpg",
+              "width": 1280,
+              "height": 1024,
+              "caption": {
+                "ko": "아수라 캐릭터 콘셉트 이미지",
+                "en": "Asura character concept art"
+              },
+              "alt": {
+                "ko": "검을 든 아수라 캐릭터 일러스트",
+                "en": "Illustration of the Asura character holding two swords"
+              }
+            }
+          ]
         }
       ]
     },
