@@ -637,6 +637,32 @@
                 "ko": "Mstar 춤 장면 위에 표시된 물리 및 게임 성능 통계",
                 "en": "Physics and game performance statistics over an Mstar dance scene"
               }
+            },
+            {
+              "path": "./assets/projects/mstar-lighting-full-body.jpg",
+              "width": 771,
+              "height": 1110,
+              "caption": {
+                "ko": "Unreal Engine 3 캐릭터 조명 테스트 · 전신",
+                "en": "Character lighting test in Unreal Engine 3 · Full body"
+              },
+              "alt": {
+                "ko": "춤 동작 중인 캐릭터의 전신과 바닥에 드리운 그림자",
+                "en": "Full-body view of a character mid-dance with a shadow on the floor"
+              }
+            },
+            {
+              "path": "./assets/projects/mstar-lighting-face.jpg",
+              "width": 329,
+              "height": 378,
+              "caption": {
+                "ko": "Unreal Engine 3 캐릭터 조명 테스트 · 얼굴",
+                "en": "Character lighting test in Unreal Engine 3 · Face"
+              },
+              "alt": {
+                "ko": "푸른 배경 앞에서 조명을 받은 캐릭터 얼굴의 근접 화면",
+                "en": "Close-up of a lit character face against a blue background"
+              }
             }
           ]
         }
