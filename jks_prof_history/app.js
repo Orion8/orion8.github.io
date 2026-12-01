@@ -16,11 +16,11 @@ function companyLogo(item){if(!item.logo)return null;const t=copy[language];cons
 function visual(item){const box=el('div',null,'project-visual '+item.id);if(item.thumbnail){const img=el('img');img.src=item.thumbnail;img.alt='';img.loading='lazy';box.append(img);}else box.innerHTML='<svg viewBox="0 0 150 150" aria-hidden="true">'+(icons[item.id]||icons.memory)+'</svg>';return box;}
 function projectLinks(item){const box=el('div',null,'project-links');box.append(link(item.repo,'GitHub ↗'));if(item.demo)box.append(link(item.demo,copy[language].demo));if(item.video)box.append(link(item.video,copy[language].video));return box;}
 
-function referenceLinks(work,compact=false){
+function referenceLinks(work){
  if(!work.references?.length)return null;
  const t=copy[language];
- const box=el(compact?'div':'section',null,compact?'work-resources':'project-resources');
- if(!compact)box.append(el('h2',t.productReferences),el('p',t.productReferenceIntro,'reference-intro'));
+ const box=el('section',null,'project-resources');
+ box.append(el('h2',t.productReferences),el('p',t.productReferenceIntro,'reference-intro'));
  const links=el('div',null,'reference-links');
  for(const ref of work.references){
   const a=link(ref.url,ref.label[language]+' · '+ref.publisher+' ↗');
@@ -91,7 +91,7 @@ if(project){
  const refs=referenceLinks(project);if(refs)target.append(refs);
  if(additional.length){const section=contributions(additional,t.additionalContributions);section.classList.add('additional-contributions');target.append(section);}
  const context=el('p',null,'detail-context');context.append(el('span',t.projectContext+' · '),internal(detailURL(company),company.title[language]+' ↗'));target.append(context);
- const siblings=el('nav',null,'sibling-projects');siblings.setAttribute('aria-label',t.allProjects);company.work.forEach(work=>{const a=internal(detailURL(company,work),work.title);if(work.id===project.id)a.setAttribute('aria-current','page');siblings.append(a);});target.append(siblings);}else{target.append(contributions(company.details,t.contributions));const section=el('section',null,'detail-section');section.append(el('h2',t.companyProjects));const list=el('div',null,'work-list');company.work.forEach(work=>{const row=el('div',null,'work-item');const a=internal(detailURL(company,work),'','work-link');a.append(el('span',work.title),el('span','↗'));row.append(a);const refs=referenceLinks(work,true);if(refs)row.append(refs);list.append(row);});section.append(list);target.append(section);const neighbors=el('nav',null,'chapter-navigation');const index=content.career.indexOf(company);for(const [next,key,arrow] of [[index-1,'previousChapter','← '],[index+1,'nextChapter','→ ']]){if(content.career[next]){const item=content.career[next];const a=internal(detailURL(item),'');a.append(el('small',arrow+t[key]),el('span',item.title[language]));neighbors.append(a);}}target.append(neighbors);}
+ const siblings=el('nav',null,'sibling-projects');siblings.setAttribute('aria-label',t.allProjects);company.work.forEach(work=>{const a=internal(detailURL(company,work),work.title);if(work.id===project.id)a.setAttribute('aria-current','page');siblings.append(a);});target.append(siblings);}else{target.append(contributions(company.details,t.contributions));const section=el('section',null,'detail-section');section.append(el('h2',t.companyProjects));const list=el('div',null,'work-list');company.work.forEach(work=>{const row=el('div',null,'work-item');const a=internal(detailURL(company,work),'','work-link');a.append(el('span',work.title),el('span','↗'));row.append(a);list.append(row);});section.append(list);target.append(section);const neighbors=el('nav',null,'chapter-navigation');const index=content.career.indexOf(company);for(const [next,key,arrow] of [[index-1,'previousChapter','← '],[index+1,'nextChapter','→ ']]){if(content.career[next]){const item=content.career[next];const a=internal(detailURL(item),'');a.append(el('small',arrow+t[key]),el('span',item.title[language]));neighbors.append(a);}}target.append(neighbors);}
 }
 function renderHobbyLockNotice(){
  let dialog=document.querySelector('#hobby-lock-dialog');
