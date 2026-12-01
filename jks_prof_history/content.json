@@ -97,7 +97,9 @@
         "en": "Built the world of a PlayStation fishing game: fishing lines, water, boats, and fish behavior."
       },
       "projects": [
-        "Black Bass with Blue Marlin · PlayStation"
+        "Black Bass with Blue Marlin · PlayStation",
+        "Midnight Run · Windows 95",
+        "3D texture mapping research"
       ],
       "details": [
         {
@@ -120,16 +122,20 @@
           "title": "Black Bass with Blue Marlin · PlayStation",
           "details": [
             {
-              "ko": "낚싯대의 휨·진동, 낚싯줄 물리, 보트 조작·동역학과 청새치 행동 구현.",
-              "en": "Implemented rod bending and vibration, fishing-line physics, boat controls and dynamics, and marlin behavior."
+              "ko": "낚싯대의 휨과 진동, 낚싯줄 물리, 보트 조작과 동역학을 구현했습니다. 3D 벡터 기반 청새치 움직임으로 낚싯줄에 사실적인 장력이 걸리도록 했습니다.",
+              "en": "Implemented rod bending and vibration, fishing-line physics, and boat controls and dynamics. Used 3D vector-based marlin behavior to produce realistic fishing-line tension."
             },
             {
-              "ko": "호수 지형·수면 반사·환경 밉매핑, 수중·하늘 배경과 카메라 제어 구현.",
-              "en": "Built lake geometry, water reflections, environment mipmapping, underwater and sky backgrounds, and camera controls."
+              "ko": "호수 지형 생성, 수면 반사, 환경 밉매핑, 수중과 하늘 배경, 카메라 제어 및 애니메이션을 구현했습니다.",
+              "en": "Built lake geometry generation, water reflections, environment mipmapping, underwater and sky backgrounds, and camera control and animation."
             },
             {
               "ko": "인게임 캐릭터 애니메이션 도구, 충돌 검사, FMV 재생과 HUD 구현.",
               "en": "Developed an in-game character animation tool, collision detection, FMV playback, and HUD systems."
+            },
+            {
+              "ko": "낚시 포인트 제작, 호수 지형 생성, 바다 낚시 레벨 데이터 제작을 돕는 도구를 만들었습니다.",
+              "en": "Built tools for creating fishing points, generating lake geometry, and producing ocean fishing level data."
             }
           ],
           "references": [
@@ -147,6 +153,34 @@
           "summary": {
             "ko": "낚싯대와 보트를 조작해 물고기를 낚는 PlayStation 낚시 게임입니다.",
             "en": "A PlayStation fishing game featuring rod and boat controls."
+          }
+        },
+        {
+          "id": "midnight-run",
+          "title": "Midnight Run · Windows 95",
+          "details": [
+            {
+              "ko": "아케이드판의 OpenGL 그래픽을 Microsoft DirectX 2.0의 Direct3D로 이식했습니다.",
+              "en": "Ported the arcade game’s OpenGL graphics to Direct3D using Microsoft DirectX 2.0."
+            }
+          ],
+          "summary": {
+            "ko": "아케이드 3D 레이싱 게임의 Windows 95 이식 프로젝트입니다.",
+            "en": "The Windows 95 port of a 3D arcade racing game."
+          }
+        },
+        {
+          "id": "texture-mapping-research",
+          "title": "3D texture mapping research",
+          "details": [
+            {
+              "ko": "1997년 7월부터 8월까지 3D 텍스처 매핑을 연구했습니다.",
+              "en": "Researched 3D texture mapping in July and August 1997."
+            }
+          ],
+          "summary": {
+            "ko": "3D 텍스처 매핑에 관한 연구 프로젝트입니다.",
+            "en": "A research project on 3D texture mapping."
           }
         }
       ]
@@ -174,7 +208,8 @@
         "BattleTanx: Global Assault · PlayStation",
         "Monsters · PS2",
         "Army Men: Squad Leader · PS2",
-        "WDL: Thunder Tank"
+        "WDL: Thunder Tank",
+        "Cubix: Extremes · GameCube"
       ],
       "details": [
         {
@@ -202,8 +237,24 @@
           "title": "BattleTanx: Global Assault · PlayStation",
           "details": [
             {
-              "ko": "BattleTanx: 컬링, 사운드 우선순위, 레이더 HUD, 메모리 카드 파일 시스템, 5개 언어 현지화, FMV와 VRAM 사용량 뷰어 구현.",
-              "en": "BattleTanx: implemented culling, sound priorities, radar HUD, memory-card file handling, five-language localization, FMV, and a VRAM usage viewer."
+              "ko": "인스턴스 컬링과 위치 기반 사운드를 구현하고, 제한된 오디오 채널의 재생 우선순위를 관리하는 시스템을 개발했습니다.",
+              "en": "Implemented instance culling and positional audio, including playback priority management for the limited sound channels."
+            },
+            {
+              "ko": "적 위치를 표시하는 레이더 HUD와 스크롤 텍스트 처리, 메모리 카드 파일 시스템을 구현하고 5개 언어 현지화를 작업했습니다.",
+              "en": "Implemented the radar HUD for enemy positions, scrolling text handling, and the memory card file system, and worked on five-language localization."
+            },
+            {
+              "ko": "Nintendo 64의 메뉴와 레벨 로딩 코드를 PlayStation에 이식하고, 메뉴 리소스 로딩을 구현했습니다.",
+              "en": "Ported the menu and level-loading code from Nintendo 64 to PlayStation and implemented menu resource loading."
+            },
+            {
+              "ko": "FMV 재생 관리자를 구현하고, 느린 CD 읽기를 보완하기 위해 전체 화면 배경 이미지를 캐싱했습니다.",
+              "en": "Implemented FMV playback management and cached fullscreen background images to compensate for slow CD reads."
+            },
+            {
+              "ko": "BMP 텍스처 변환 도구 Bmp2Tex, 사운드 파일 패킹 도구 Vag2Sfx, 전체 화면 BMP 패킹 도구 Tex2Ful, 런타임 VRAM 텍스처 배치 뷰어를 만들었습니다.",
+              "en": "Built Bmp2Tex for BMP texture conversion, Vag2Sfx for packing sound files, Tex2Ful for packing fullscreen BMPs, and a runtime VRAM texture layout viewer."
             }
           ],
           "references": [
@@ -251,8 +302,16 @@
           "title": "Monsters · PS2",
           "details": [
             {
-              "ko": "Monsters: 건물 붕괴·변형 최적화, 화재 확산과 그을음 효과, 건물 층 비트마스크용 PS2 어셈블리 구현.",
-              "en": "Monsters: improved collapsing buildings and damaged geometry, fire propagation and scorch effects, and PS2 assembly for building-floor bitmasks."
+              "ko": "건물의 일부가 떨어져 나가거나 폭발하도록 구현하고, 손상된 건물 내부와 파괴 가능한 오브젝트가 드러나도록 처리했습니다.",
+              "en": "Implemented building chunks falling away and explosions, and exposed damaged building interiors and destructible objects."
+            },
+            {
+              "ko": "손상된 건물의 폴리곤 수를 줄이고, 건물 층 비트마스크에 필요한 128비트 연산을 PS2 어셈블리로 작성했습니다.",
+              "en": "Reduced polygon counts on damaged buildings and wrote PS2 assembly for the 128-bit operations needed by building floor bitmasks."
+            },
+            {
+              "ko": "화재가 점화되고 번지다가 소진되는 동작과 데이터 기반 화재 동작을 구현했습니다. 그을음 효과도 작업했습니다.",
+              "en": "Implemented ignition, spreading, burnout, and data-driven fire behavior. Also worked on scorch effects."
             }
           ],
           "summary": {
@@ -265,8 +324,16 @@
           "title": "Army Men: Squad Leader · PS2",
           "details": [
             {
-              "ko": "Army Men: 차량과 Havok 물리 연동, 캐릭터·월드 충돌, 운전·포수 카메라, NPC 차량 경로 추종과 화염방사기 구현.",
-              "en": "Army Men: implemented vehicle integration with Havok, character/world collisions, driver and gunner cameras, NPC vehicle path following, and flamethrowers."
+              "ko": "지프, 전차, 오토바이를 설계·구현하고 차량을 Havok 물리 엔진과 연동했습니다.",
+              "en": "Designed and implemented jeeps, tanks, and motorcycles and integrated vehicles with the Havok physics engine."
+            },
+            {
+              "ko": "플레이어 캐릭터와 월드 오브젝트 사이의 충돌을 구현하고, 운전 모드와 포수 모드의 카메라를 제어했습니다.",
+              "en": "Implemented player-character collision with world objects and camera controls for driver and gunner modes."
+            },
+            {
+              "ko": "NPC 차량의 경로 추종과 화염방사기 및 화염 오브젝트를 구현했습니다.",
+              "en": "Implemented path-following for non-player vehicles, along with the flamethrower and fire objects."
             }
           ],
           "summary": {
@@ -277,7 +344,20 @@
         {
           "id": "wdl-thunder-tank",
           "title": "WDL: Thunder Tank",
-          "details": [],
+          "details": [
+            {
+              "ko": "체력 흡수, Death Blossom, Energy Ring 등의 전차 무기를 구현했습니다.",
+              "en": "Implemented tank weapons including Health Drain, Death Blossom, and Energy Ring."
+            },
+            {
+              "ko": "영상 기반 사용자 인터페이스를 구현했습니다.",
+              "en": "Implemented a video-based user interface."
+            },
+            {
+              "ko": "다국어 현지화를 작업했습니다.",
+              "en": "Worked on multilingual localization."
+            }
+          ],
           "references": [
             {
               "url": "https://www.mobygames.com/game/233465/world-destruction-league-thunder-tanks/credits/playstation/",
@@ -315,6 +395,28 @@
           "summary": {
             "ko": "전차 전투를 중심으로 한 PlayStation 액션 게임입니다.",
             "en": "A PlayStation action game focused on tank combat."
+          }
+        },
+        {
+          "id": "cubix-extremes",
+          "title": "Cubix: Extremes · GameCube",
+          "details": [
+            {
+              "ko": "Monsters에서 개발한 건물 붕괴 코드를 RenderWare Graphics API를 사용해 PS2에서 GameCube로 이식했습니다. 화염과 파편화 모델 등 일부 동적 오브젝트도 이식했습니다.",
+              "en": "Ported the PS2 collapsible-building code from Monsters to GameCube with the RenderWare Graphics API, along with dynamic objects such as fire and fragmenting models."
+            },
+            {
+              "ko": "삼각형 세분화와 조각별 물리를 이용한 자동 파편화와 건물 복구를 구현했습니다.",
+              "en": "Implemented automatic fragmentation using triangle subdivision and per-piece dynamics, along with building repair."
+            },
+            {
+              "ko": "게임 내 건물과 파편의 그림자 데이터를 추출하고, 오브젝트의 그림자용 경계 데이터를 뽑는 Edgemaker 도구를 만들었습니다.",
+              "en": "Extracted shadow data for in-game buildings and fragments and built Edgemaker to extract object edge data for shadows."
+            }
+          ],
+          "summary": {
+            "ko": "건물 붕괴와 파편 효과를 구현한 GameCube 액션 프로젝트입니다.",
+            "en": "A GameCube action project featuring collapsible buildings and fragmentation."
           }
         }
       ]
@@ -483,8 +585,8 @@
               "en": "Developed character action states, attack collisions, and item/object dynamics using Open Dynamics Engine."
             },
             {
-              "ko": "삼각형 세분화와 조각별 물리 적용을 통한 자동 파편화 시스템, 프로젝트 일정·업무 우선순위 관리.",
-              "en": "Built automatic object fragmentation with triangle subdivision and per-fragment physics; managed schedules and task priorities."
+              "ko": "삼각형을 세분화하고 조각별 물리를 적용하는 자동 파편화 시스템을 구현했습니다. 개발팀을 이끌고 일정과 업무 우선순위를 관리했습니다.",
+              "en": "Built automatic object fragmentation through triangle subdivision and per-piece dynamics. Led the engineering team and managed schedules and task priorities."
             }
           ],
           "references": [
@@ -527,7 +629,9 @@
         "en": "Directed three client teams for Mstar, an Unreal Engine 3 rhythm game, and developed character, physics, and network systems."
       },
       "projects": [
-        "Mstar · PC / Unreal Engine 3"
+        "Mstar · PC / Unreal Engine 3",
+        "Cuturier · PC / Unity",
+        "Web game prototype · PC / Unity"
       ],
       "details": [
         {
@@ -555,8 +659,8 @@
           "title": "Mstar · PC / Unreal Engine 3",
           "details": [
             {
-              "ko": "클라이언트 개발팀을 이끌고 팀 구성, 일정·우선순위, 마일스톤·패치별 소스 브랜치 계획을 관리했습니다.",
-              "en": "Led client development teams and managed team structure, schedules, priorities, and source branch plans for milestones and patches."
+              "ko": "클라이언트 개발팀 3개를 이끌고 팀 구성, 일정과 업무 우선순위, 마일스톤 및 패치별 소스 코드 브랜치 계획을 관리했습니다.",
+              "en": "Directed three client development teams and managed team structure, schedules, task priorities, and source branches for milestones and patches."
             },
             {
               "ko": "무대 액션용 캐릭터 상태, PhysX 강체 기반 의상·머리카락·액세서리 움직임 구현.",
@@ -665,6 +769,50 @@
               }
             }
           ]
+        },
+        {
+          "id": "cuturier",
+          "title": "Cuturier · PC / Unity",
+          "details": [
+            {
+              "ko": "프로젝트에 Unity 3D를 사용할 수 있는지 검토했습니다.",
+              "en": "Evaluated Unity 3D for the project."
+            },
+            {
+              "ko": "원단, 셰이더, 아바타, 마네킹을 다루는 의상 디자인과 커스터마이징 시스템을 개발했습니다.",
+              "en": "Developed a clothing design and customization system covering fabrics, shaders, avatars, and mannequins."
+            },
+            {
+              "ko": "카메라 연출과 아이템의 강체 물리 설정을 작업했습니다.",
+              "en": "Worked on camera behavior and rigid-body physics for items."
+            }
+          ],
+          "summary": {
+            "ko": "의상 디자인과 커스터마이징을 중심으로 한 PC 소셜 게임 프로젝트입니다.",
+            "en": "A PC social game project centered on clothing design and customization."
+          }
+        },
+        {
+          "id": "unity-web-prototype",
+          "title": "Web game prototype · PC / Unity",
+          "details": [
+            {
+              "ko": "소프트웨어 엔지니어 팀을 이끌고 Unity 3D를 연구했습니다.",
+              "en": "Led the software engineering team and researched Unity 3D."
+            },
+            {
+              "ko": "캐릭터의 머리카락과 귀걸이에 강체 물리를 설정했습니다.",
+              "en": "Set up rigid-body physics for character hair and earrings."
+            },
+            {
+              "ko": "Shader 2.0과 호환되도록 셰이더를 수정했습니다.",
+              "en": "Updated shaders for Shader 2.0 compatibility."
+            }
+          ],
+          "summary": {
+            "ko": "Unity 3D의 웹 게임 적용을 검토하기 위한 PC 프로토타입입니다.",
+            "en": "A PC prototype exploring Unity 3D for a web-based game."
+          }
         }
       ]
     },
@@ -690,7 +838,9 @@
       "projects": [
         "InvaderZ · iOS",
         "BBBomb · iOS",
-        "Mobile device research · Unity"
+        "Mobile device research · Unity",
+        "Fighters prototype · Android / Unity",
+        "Pandora Zoo prototype · Mobile / Unity"
       ],
       "details": [
         {
@@ -713,13 +863,13 @@
           "title": "InvaderZ · iOS",
           "details": [
             {
-              "ko": "InvaderZ: 미사일·레이저·지뢰 등 무기, UI와 터치 조작 구현.",
-              "en": "InvaderZ: developed weapons including missiles, lasers, and mines, plus UI and touch controls."
+              "ko": "미사일, 레이저, 지뢰, 핵무기 등 다양한 무기를 개발하고 UI와 터치 조작을 구현했습니다.",
+              "en": "Developed weapons including missiles, lasers, mines, and nukes, and implemented UI and touch controls."
             }
           ],
           "summary": {
-            "ko": "미사일, 레이저, 지뢰 등을 터치로 조작하는 iOS 게임입니다.",
-            "en": "An iOS game with touch controls and weapons including missiles, lasers, and mines."
+            "ko": "터치로 조작하는 Unity 기반 iOS 슈팅 게임입니다.",
+            "en": "A Unity-based iOS shooter with touch controls."
           }
         },
         {
@@ -744,8 +894,8 @@
             }
           ],
           "summary": {
-            "ko": "iPhone 4에서 플레이 테스트를 진행한 iOS 게임입니다.",
-            "en": "An iOS game playtested on an iPhone 4."
+            "ko": "Unity로 만든 iOS용 2D 캐주얼 게임으로, iPhone 4에서 플레이 테스트를 진행했습니다.",
+            "en": "A 2D casual game for iOS built with Unity and playtested on an iPhone 4."
           }
         },
         {
@@ -760,6 +910,46 @@
           "summary": {
             "ko": "iPhone 4의 자이로스코프 입력과 실시간 수중 표현을 살펴본 Unity 실험입니다.",
             "en": "A Unity experiment exploring iPhone 4 gyroscope input and real-time underwater visuals."
+          }
+        },
+        {
+          "id": "fighters",
+          "title": "Fighters prototype · Android / Unity",
+          "details": [
+            {
+              "ko": "캐릭터 전투 시스템을 위한 유한 상태 머신(FSM)을 연구·개발했습니다.",
+              "en": "Researched and developed finite state machines (FSMs) for the character combat system."
+            },
+            {
+              "ko": "라이트매핑과 오클루전 컬링을 적용했습니다.",
+              "en": "Applied lightmapping and occlusion culling."
+            },
+            {
+              "ko": "카메라 연출과 아이템 물리 설정을 작업했습니다.",
+              "en": "Worked on camera behavior and item physics setup."
+            }
+          ],
+          "summary": {
+            "ko": "Unity로 제작한 Android 격투 게임 프로토타입입니다.",
+            "en": "An Android fighting game prototype built with Unity."
+          }
+        },
+        {
+          "id": "pandora-zoo",
+          "title": "Pandora Zoo prototype · Mobile / Unity",
+          "details": [
+            {
+              "ko": "카메라 연출과 타일 기반 오브젝트 배치를 작업했습니다.",
+              "en": "Worked on camera behavior and tile-based object placement."
+            },
+            {
+              "ko": "강체 물리를 적용하고 기획 요구에 맞춰 셰이더를 수정했습니다.",
+              "en": "Applied rigid-body physics and modified shaders to meet design requirements."
+            }
+          ],
+          "summary": {
+            "ko": "타일 기반 오브젝트 배치를 사용하는 Unity 모바일 소셜 게임 프로토타입입니다.",
+            "en": "A Unity prototype for a mobile social game with tile-based object placement."
           }
         }
       ]
@@ -949,8 +1139,8 @@
               "en": "Designed the software architecture for real-time combat and built movement, hit reactions, targeting, character-dependent damage, combos, skill cooldowns, boss battles, and PvP."
             },
             {
-              "ko": "웨이브 스포너·트리거·목표 추적 미션, 근접·발사체·기절·패시브 스킬과 게임 데이터 테이블 설계.",
-              "en": "Developed wave spawners, triggers, mission tracking, melee/projectile/stun/passive skills, and game-property table structures."
+              "ko": "전투 전 컷신과 적 스폰을 구현했습니다. 웨이브 스포너, 트리거, 목표 추적을 갖춘 미션 시스템과 공격 거리와 피해 범위를 지원하는 근접, 발사체, 기절, 패시브 스킬을 개발했습니다. 스킬, 캐릭터, 몬스터, 레벨의 데이터 테이블을 설계했습니다.",
+              "en": "Built pre-battle cutscenes and enemy spawning. Developed wave spawning, triggers, and goal tracking for missions, plus melee, projectile, stun, and passive skills with attack distance and damage range. Designed data tables for skills, characters, monsters, and levels."
             },
             {
               "ko": "Unity Mecanim을 활용한 캐릭터 간 애니메이션 리타기팅 적용.",
@@ -1052,8 +1242,8 @@
           "title": "Augmented Virtuality Prototype · Android",
           "details": [
             {
-              "ko": "카메라 프리뷰의 3D 공간 표시·화면 맞춤, 선택 배경색 제거와 3D 소품 생성·선택·삭제 구현.",
-              "en": "Implemented camera previews in 3D space, screen fitting, selected-background-color removal, and prop creation, selection, and deletion."
+              "ko": "Android 카메라 영상을 3D 공간의 화면에 표시하고 기기에 맞게 크기를 조정했습니다. 선택한 배경색을 제거하고 3D 소품을 생성, 선택, 선택 해제, 삭제하는 기능을 구현했습니다.",
+              "en": "Displayed the Android camera preview on a screen in 3D space and fitted it to the device display. Implemented selected background color removal, plus creation, selection, deselection, and deletion of 3D props."
             }
           ],
           "summary": {
@@ -1230,12 +1420,12 @@
               "en": "Implemented response rules using NLU intents/entities and NPC data, plus Timeline playback queues for animation and voice."
             },
             {
-              "ko": "Neo4j Cypher 쿼리를 이용한 게임 세계 지식 그래프와 Wikipedia 답변 연동 연구·개발.",
-              "en": "Researched and developed game-world knowledge-graph queries using Neo4j Cypher and integrated Wikipedia answers."
+              "ko": "플레이어의 질문을 Neo4j Cypher 쿼리로 변환해 게임 세계 지식 그래프에서 답을 찾는 시스템을 연구·개발했습니다. 게임 지식의 범위를 벗어난 질문에는 Wikipedia 정보를 활용하도록 했습니다.",
+              "en": "Researched and built a system that turns player questions into Neo4j Cypher queries against the game-world knowledge graph. Used Wikipedia information for questions outside the graph’s domain."
             },
             {
-              "ko": "서버 엔지니어와 프로토콜 설계, WebSocket·패킷·씬 로딩과 초대 플레이어 위치 동기화 구현.",
-              "en": "Designed protocols with server engineers and implemented WebSocket handling, packets, scene loading, and invited-player position synchronization."
+              "ko": "서버 엔지니어와 멀티플레이 프로토콜을 설계하고, 클라이언트의 요청·응답 처리, 패킷 구조, WebSocket 연결 관리, 씬 로딩, 초대된 플레이어의 위치 동기화를 구현했습니다.",
+              "en": "Designed multiplayer protocols with the server engineer and implemented client request and response handling, packet structures, WebSocket connection management, scene loading, and position synchronization for invited players."
             }
           ],
           "references": [
@@ -1283,8 +1473,16 @@
           "title": "3D RPG language-learning prototype",
           "details": [
             {
-              "ko": "프로토타입의 Timeline·Cinemachine 대화 액션, Blendshape 표정 트랙, 런타임 바인딩과 상태 기반 카메라 구현.",
-              "en": "Built prototype dialogue actions with Timeline and Cinemachine, Blendshape expression tracks, runtime bindings, and state-driven cameras."
+              "ko": "Unity Timeline과 Cinemachine으로 NPC 대화 액션을 만들고, 애니메이션 제어와 Blendshape 가중치를 조정하는 표정 트랙을 구현했습니다.",
+              "en": "Built NPC dialogue actions with Unity Timeline and Cinemachine, including animation control and a facial expression track that adjusts Blendshape weights."
+            },
+            {
+              "ko": "실행 중 대화 Timeline을 로드하고, 오브젝트를 연결해 재생하는 흐름을 구현했습니다.",
+              "en": "Implemented runtime loading, object binding, and playback of dialogue timelines."
+            },
+            {
+              "ko": "플레이어와 대화 화면의 상태에 따라 전환되는 Cinemachine 카메라를 설정하고 조정했습니다.",
+              "en": "Set up and tuned state-driven Cinemachine cameras for player and dialogue views."
             }
           ],
           "summary": {
