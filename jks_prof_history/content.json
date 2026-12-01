@@ -215,7 +215,8 @@
                 "en": "Keeseok Jeong · PlayStation credits"
               },
               "kind": "page",
-              "checkedAt": "2026-11-16"
+              "checkedAt": "2026-11-16",
+              "thumbnail": "./assets/projects/battletanx-mobygames-website.jpg"
             },
             {
               "url": "https://psxdatacenter.com/games/U/B/SLUS-01044.html",
@@ -225,7 +226,8 @@
                 "en": "Game details & screenshots"
               },
               "kind": "page",
-              "checkedAt": "2026-11-19"
+              "checkedAt": "2026-11-19",
+              "thumbnail": "./assets/projects/battletanx-psx-data-center-website.jpg"
             },
             {
               "url": "https://www.youtube.com/watch?v=hsXGZm5rOlc",
@@ -285,7 +287,8 @@
                 "en": "Keeseok Jeong · PlayStation credits"
               },
               "kind": "page",
-              "checkedAt": "2026-11-16"
+              "checkedAt": "2026-11-16",
+              "thumbnail": "./assets/projects/wdl-thunder-tank-mobygames-website.jpg"
             },
             {
               "url": "https://playstationmuseum.com/index.php/product/slus-01175/",
@@ -295,7 +298,8 @@
                 "en": "Game archive"
               },
               "kind": "page",
-              "checkedAt": "2026-11-16"
+              "checkedAt": "2026-11-16",
+              "thumbnail": "./assets/projects/wdl-thunder-tank-the-playstation-museum-website.jpg"
             },
             {
               "url": "https://www.youtube.com/watch?v=Ow54aiObpYU",
@@ -392,7 +396,8 @@
                 "en": "Original review"
               },
               "kind": "page",
-              "checkedAt": "2026-11-16"
+              "checkedAt": "2026-11-16",
+              "thumbnail": "./assets/projects/tantra-v2-game-chosun-website.jpg"
             }
           ],
           "summary": {
@@ -463,7 +468,8 @@
                 "en": "Official press release"
               },
               "kind": "page",
-              "checkedAt": "2026-11-16"
+              "checkedAt": "2026-11-16",
+              "thumbnail": "./assets/projects/round-2-newswire-website.jpg"
             }
           ],
           "summary": {
@@ -582,7 +588,8 @@
                 "en": "Official press release"
               },
               "kind": "page",
-              "checkedAt": "2026-11-16"
+              "checkedAt": "2026-11-16",
+              "thumbnail": "./assets/projects/mstar-netmarble-website.jpg"
             }
           ],
           "summary": {
@@ -773,7 +780,8 @@
                 "en": "Launch coverage"
               },
               "kind": "page",
-              "checkedAt": "2026-11-16"
+              "checkedAt": "2026-11-16",
+              "thumbnail": "./assets/projects/knightly-adventure-pocket-gamer-website.jpg"
             },
             {
               "url": "https://www.youtube.com/watch?v=PnF1UEr0q-U",
@@ -803,7 +811,8 @@
                 "en": "Knightly Adventure is a social action roleplaying game that can be played across multiple devices."
               },
               "kind": "page",
-              "checkedAt": "2026-11-29"
+              "checkedAt": "2026-11-29",
+              "thumbnail": "./assets/projects/knightly-adventure-gamespot-website.jpg"
             },
             {
               "url": "https://www.youtube.com/watch?v=_tE_EmFa7Vs",
@@ -903,7 +912,8 @@
                 "en": "Official press release"
               },
               "kind": "page",
-              "checkedAt": "2026-11-16"
+              "checkedAt": "2026-11-16",
+              "thumbnail": "./assets/projects/tower-of-god-naver-website.jpg"
             },
             {
               "url": "https://www.youtube.com/watch?v=I8TjOyoeDa4",
@@ -1076,7 +1086,8 @@
               },
               "kind": "page",
               "checkedAt": "2026-11-16",
-              "evidence": "https://www.taptap.io/app/87415"
+              "evidence": "https://www.taptap.io/app/87415",
+              "thumbnail": "./assets/projects/poingpoing-google-play-website.jpg"
             },
             {
               "url": "https://apps.apple.com/us/app/poing-poing-jump-to-freedom/id1354891644",
@@ -1086,7 +1097,8 @@
                 "en": "iOS store page"
               },
               "kind": "page",
-              "checkedAt": "2026-11-29"
+              "checkedAt": "2026-11-29",
+              "thumbnail": "./assets/projects/poingpoing-app-store-website.jpg"
             },
             {
               "url": "https://www.youtube.com/watch?v=vm-5yOiVC0c",
