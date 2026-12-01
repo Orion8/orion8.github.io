@@ -145,8 +145,8 @@
             }
           ],
           "summary": {
-            "ko": "PlayStation 낚시 게임의 물리와 환경, 플레이 시스템을 구현했습니다.",
-            "en": "Built physics, environments, and gameplay systems for a PlayStation fishing game."
+            "ko": "낚싯대와 보트를 조작해 물고기를 낚는 PlayStation 낚시 게임입니다.",
+            "en": "A PlayStation fishing game featuring rod and boat controls."
           }
         }
       ]
@@ -242,8 +242,8 @@
             }
           ],
           "summary": {
-            "ko": "PlayStation 전차 액션 게임의 렌더링·오디오·저장과 현지화 기능을 구현했습니다.",
-            "en": "Implemented rendering, audio, save handling, and localization features for the PlayStation tank action game."
+            "ko": "전차를 조종해 전투를 벌이는 PlayStation 액션 게임입니다.",
+            "en": "A PlayStation action game centered on tank combat."
           }
         },
         {
@@ -256,8 +256,8 @@
             }
           ],
           "summary": {
-            "ko": "PS2에서 건물 붕괴와 화재 표현을 구현하고 최적화했습니다.",
-            "en": "Implemented and optimized building destruction and fire effects on PS2."
+            "ko": "건물 붕괴와 화재 확산을 다룬 PlayStation 2 프로젝트입니다.",
+            "en": "A PlayStation 2 project featuring building destruction and spreading fires."
           }
         },
         {
@@ -270,8 +270,8 @@
             }
           ],
           "summary": {
-            "ko": "PS2 게임의 차량 물리와 카메라, NPC 차량 행동을 구현했습니다.",
-            "en": "Implemented vehicle physics, cameras, and NPC vehicle behavior for the PS2 game."
+            "ko": "차량을 운전하고 포수 시점에서 전투를 벌이는 PlayStation 2 프로젝트입니다.",
+            "en": "A PlayStation 2 project featuring vehicle combat from driver and gunner perspectives."
           }
         },
         {
@@ -313,8 +313,8 @@
             }
           ],
           "summary": {
-            "ko": "3DO 재직 당시 참여한 콘솔 게임 프로젝트입니다.",
-            "en": "A console game project I worked on at 3DO."
+            "ko": "전차 전투를 중심으로 한 PlayStation 액션 게임입니다.",
+            "en": "A PlayStation action game focused on tank combat."
           }
         }
       ]
@@ -401,8 +401,8 @@
             }
           ],
           "summary": {
-            "ko": "서버·기획 이슈의 해결 과정을 지원하고 팀 간 일정과 작업을 조율해 Tantra V2 출시를 진행했습니다.",
-            "en": "Supported server and design issue resolution and coordinated schedules and work across teams through the Tantra V2 release."
+            "ko": "고대 인도 신화를 바탕으로 한 PC MMORPG 탄트라의 두 번째 버전입니다.",
+            "en": "The second version of Tantra, a PC MMORPG inspired by ancient Indian mythology."
           },
           "screenshots": [
             {
@@ -501,8 +501,8 @@
             }
           ],
           "summary": {
-            "ko": "온라인 격투 게임의 캐릭터 액션과 물리·파편화 시스템을 개발했습니다.",
-            "en": "Developed character action, physics, and fragmentation systems for an online fighting game."
+            "ko": "캐릭터 간 대전과 물리 효과를 결합한 온라인 격투 게임입니다.",
+            "en": "An online fighting game with character combat and physics effects."
           }
         }
       ]
@@ -555,8 +555,8 @@
           "title": "Mstar · PC / Unreal Engine 3",
           "details": [
             {
-              "ko": "팀 구성, 일정·우선순위, 마일스톤·패치별 소스 브랜치 계획 관리.",
-              "en": "Managed team structure, schedules, priorities, and source-branch plans for milestones and patches."
+              "ko": "클라이언트 개발팀을 이끌고 팀 구성, 일정·우선순위, 마일스톤·패치별 소스 브랜치 계획을 관리했습니다.",
+              "en": "Led client development teams and managed team structure, schedules, priorities, and source branch plans for milestones and patches."
             },
             {
               "ko": "무대 액션용 캐릭터 상태, PhysX 강체 기반 의상·머리카락·액세서리 움직임 구현.",
@@ -621,8 +621,8 @@
             }
           ],
           "summary": {
-            "ko": "Unreal Engine 3 리듬 게임에서 클라이언트 팀을 이끌고 캐릭터 물리와 네트워크 시스템을 개발했습니다.",
-            "en": "Led client teams and developed character physics and network systems for an Unreal Engine 3 rhythm game."
+            "ko": "캐릭터가 음악에 맞춰 춤을 추는 Unreal Engine 3 기반 온라인 리듬 게임입니다.",
+            "en": "An online rhythm game built with Unreal Engine 3, featuring characters who dance to music."
           },
           "screenshots": [
             {
@@ -718,8 +718,8 @@
             }
           ],
           "summary": {
-            "ko": "iOS 게임의 무기 시스템과 UI, 터치 조작을 구현했습니다.",
-            "en": "Implemented weapon systems, UI, and touch controls for the iOS game."
+            "ko": "미사일, 레이저, 지뢰 등을 터치로 조작하는 iOS 게임입니다.",
+            "en": "An iOS game with touch controls and weapons including missiles, lasers, and mines."
           }
         },
         {
@@ -744,8 +744,8 @@
             }
           ],
           "summary": {
-            "ko": "iOS 게임의 게임플레이를 설계하고 전체 게임플레이 기능을 구현했습니다.",
-            "en": "Designed gameplay and implemented all gameplay functionality for the iOS game."
+            "ko": "iPhone 4에서 플레이 테스트를 진행한 iOS 게임입니다.",
+            "en": "An iOS game playtested on an iPhone 4."
           }
         },
         {
@@ -758,8 +758,8 @@
             }
           ],
           "summary": {
-            "ko": "모바일 입력과 수중 장면 표현을 Unity로 실험했습니다.",
-            "en": "Explored mobile input and underwater scene techniques in Unity."
+            "ko": "iPhone 4의 자이로스코프 입력과 실시간 수중 표현을 살펴본 Unity 실험입니다.",
+            "en": "A Unity experiment exploring iPhone 4 gyroscope input and real-time underwater visuals."
           }
         }
       ]
@@ -880,8 +880,8 @@
             }
           ],
           "summary": {
-            "ko": "농장 경영과 전투가 결합된 게임의 캐릭터·전투 시스템을 설계하고 구현했습니다.",
-            "en": "Designed and implemented character and combat systems for a game combining farm management and action RPG gameplay."
+            "ko": "농장 경영과 퀘스트, 전투를 결합한 소셜 액션 RPG로, 여러 기기에서 플레이할 수 있습니다.",
+            "en": "A social action RPG that combines farming, quests, and combat and can be played across multiple devices."
           }
         }
       ]
@@ -945,8 +945,8 @@
               "en": "Applied a data-driven design that separated combat data from runtime logic. Organized combat parameters into categorized tables so game designers could add and adjust values and have them reflected in combat without modifying code."
             },
             {
-              "ko": "이동·피격·타기팅·캐릭터 유형별 피해 계산·콤보·스킬 쿨타임·보스전·PvP 구현.",
-              "en": "Built movement, hit reactions, targeting, character-dependent damage, combos, skill cooldowns, boss battles, and PvP."
+              "ko": "실시간 전투 시스템의 소프트웨어 구조를 설계하고, 이동·피격·타기팅·캐릭터 유형별 피해 계산·콤보·스킬 쿨타임·보스전·PvP 구현.",
+              "en": "Designed the software architecture for real-time combat and built movement, hit reactions, targeting, character-dependent damage, combos, skill cooldowns, boss battles, and PvP."
             },
             {
               "ko": "웨이브 스포너·트리거·목표 추적 미션, 근접·발사체·기절·패시브 스킬과 게임 데이터 테이블 설계.",
@@ -1001,8 +1001,8 @@
             }
           ],
           "summary": {
-            "ko": "실시간 전투 시스템의 소프트웨어 구조를 설계하고, 행동 트리 AI와 데이터 중심 전투 시스템을 구현했습니다.",
-            "en": "Designed the software architecture for real-time combat and implemented behavior-tree AI and data-driven combat systems."
+            "ko": "네이버 웹툰 《신의 탑》을 원작으로 한 모바일 액션 RPG입니다. 실시간 전투에는 보스전과 PvP가 포함됩니다.",
+            "en": "A mobile action RPG based on the NAVER WEBTOON Tower of God, featuring real-time combat, boss battles, and PvP."
           }
         }
       ]
@@ -1057,8 +1057,8 @@
             }
           ],
           "summary": {
-            "ko": "카메라 영상과 편집 가능한 3D 소품을 결합하는 Android 프로토타입을 개발했습니다.",
-            "en": "Developed an Android prototype combining camera previews with editable 3D props."
+            "ko": "카메라 영상과 편집 가능한 3D 소품을 한 장면에 배치하는 Android 프로토타입입니다.",
+            "en": "An Android prototype that combines a live camera preview with editable 3D props."
           }
         },
         {
@@ -1071,8 +1071,8 @@
             }
           ],
           "summary": {
-            "ko": "Google Daydream에서 편집 가능한 콘서트 무대와 음악에 반응하는 오브젝트를 구현했습니다.",
-            "en": "Built an editable concert stage and audio-reactive objects for Google Daydream."
+            "ko": "공연 중 무대를 편집할 수 있고, 음량에 따라 무대 오브젝트가 반응하는 Google Daydream 프로토타입입니다.",
+            "en": "A Google Daydream prototype with a concert stage that can be edited at runtime and objects that respond to audio levels."
           }
         },
         {
@@ -1085,8 +1085,8 @@
             }
           ],
           "summary": {
-            "ko": "Oculus에서 음악에 반응하는 조명과 시각 효과를 구현했습니다.",
-            "en": "Implemented audio-reactive lighting and visual effects for Oculus."
+            "ko": "오디오에 반응해 조명과 파티클이 바뀌는 Oculus VR 프로토타입입니다.",
+            "en": "An Oculus VR prototype featuring lights and particles that react to audio."
           }
         }
       ]
@@ -1167,8 +1167,8 @@
             }
           ],
           "summary": {
-            "ko": "Crear를 통해 출시된 캐주얼 점프 게임의 캐릭터 액션과 런타임 레벨 생성 시스템을 개발했습니다.",
-            "en": "Developed character action and runtime level generation for a casual jumping game released through Crear."
+            "ko": "점프하며 발판을 오르는 캐주얼 게임으로, Crear를 통해 출시됐습니다.",
+            "en": "A casual platform-jumping game released through Crear."
           }
         }
       ]
@@ -1274,8 +1274,8 @@
             }
           ],
           "summary": {
-            "ko": "RPG형 언어 학습 앱의 NPC 대화와 지식 그래프, 멀티플레이 클라이언트를 개발했습니다.",
-            "en": "Developed NPC dialogue, knowledge-graph features, and multiplayer client systems for an RPG-based language-learning app."
+            "ko": "3D RPG 세계를 탐험하고 캐릭터와 대화하며 영어 말하기를 연습하는 앱입니다.",
+            "en": "An English-speaking practice app where learners explore a 3D RPG world and talk with characters."
           }
         },
         {
@@ -1288,8 +1288,8 @@
             }
           ],
           "summary": {
-            "ko": "3D RPG 언어 학습 프로토타입의 대화 연출과 표정·카메라 시스템을 구현했습니다.",
-            "en": "Implemented dialogue sequences, facial expression tracks, and camera systems for a 3D RPG language-learning prototype."
+            "ko": "캐릭터 대화와 장면 연출을 활용한 3D RPG 언어 학습 프로토타입입니다.",
+            "en": "A 3D RPG language-learning prototype centered on character dialogue and staged scenes."
           }
         }
       ]
@@ -1352,8 +1352,8 @@
             }
           ],
           "summary": {
-            "ko": "Magic Leap 2와 Unity로 매장 데이터를 3D 공간으로 구성하는 디지털 트윈 클라이언트를 개발했습니다.",
-            "en": "Developed a digital-twin client that builds 3D store spaces from store data using Magic Leap 2 and Unity."
+            "ko": "매장 설명 데이터를 바탕으로 3D 매장 공간을 재현하는 Magic Leap 2용 Unity 앱입니다.",
+            "en": "A Unity app for Magic Leap 2 that recreates a store in 3D from store description data."
           },
           "references": [
             {
@@ -1388,8 +1388,8 @@
             }
           ],
           "summary": {
-            "ko": "시선과 손동작으로 조작하는 MR 인터랙션 프로토타입을 개발했습니다.",
-            "en": "Developed an MR interaction prototype controlled through gaze and hand gestures."
+            "ko": "시선과 손동작으로 버튼을 선택하는 Magic Leap 2 혼합현실 프로토타입입니다.",
+            "en": "A mixed reality prototype for selecting buttons with gaze and hand gestures on Magic Leap 2."
           },
           "references": [
             {
