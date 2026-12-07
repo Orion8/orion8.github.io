@@ -98,8 +98,7 @@
       },
       "projects": [
         "Black Bass with Blue Marlin · PlayStation",
-        "Midnight Run · Windows 95",
-        "3D texture mapping research"
+        "Midnight Run · Windows 95"
       ],
       "details": [
         {
@@ -167,20 +166,6 @@
           "summary": {
             "ko": "아케이드 3D 레이싱 게임의 Windows 95 이식 프로젝트입니다.",
             "en": "The Windows 95 port of a 3D arcade racing game."
-          }
-        },
-        {
-          "id": "texture-mapping-research",
-          "title": "3D texture mapping research",
-          "details": [
-            {
-              "ko": "1997년 7월부터 8월까지 3D 텍스처 매핑을 연구했습니다.",
-              "en": "Researched 3D texture mapping in July and August 1997."
-            }
-          ],
-          "summary": {
-            "ko": "3D 텍스처 매핑에 관한 연구 프로젝트입니다.",
-            "en": "A research project on 3D texture mapping."
           }
         }
       ]
